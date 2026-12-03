@@ -1,10 +1,16 @@
-In this chapter of hello_word.cpp we are going to learn about the basic of C++ coding.
+# Lesson 1: Hello, World! 👋
 
+<<<<<<< HEAD
 # Lesson 1: Hello, World! 
 
 Welcome to your very first C++ program! Before building complex apps or games, every programmer starts by making the computer say **"Hello World"**.
 
 ## The Code (`hello_world.cpp`)
+=======
+Welcome to your very first C++ program! Before building complex apps or games, every programmer starts by making the computer say **"Hello World"**.
+
+## 💻 The Code (`hello_world.cpp`)
+>>>>>>> 5322fab (	modified:   hello_world/README.md)
 
 ```cpp
 #include <iostream>
@@ -17,7 +23,11 @@ int main() {
 
 ---
 
+<<<<<<< HEAD
 ## Line-by-Line Explanation
+=======
+## 🔍 Line-by-Line Explanation
+>>>>>>> 5322fab (	modified:   hello_world/README.md)
 
 ### 1. `#include <iostream>`
 * **What it means:** "Include Input/Output Stream."
@@ -41,7 +51,11 @@ Let's break this line into four small pieces:
 
 ---
 
+<<<<<<< HEAD
 ## How to Run This Code
+=======
+## ▶️ How to Run This Code
+>>>>>>> 5322fab (	modified:   hello_world/README.md)
 
 Open your terminal in the main repository folder and run these two commands:
 
@@ -58,6 +72,7 @@ g++ hello_world/hello_world.cpp -o hello
 Try editing `hello_world.cpp` to:
 1. Print your own name instead of `"Hello World"`.
 2. Add a second `std::cout` line below the first one that prints `"I am learning C++!"`.
+<<<<<<< HEAD
 
 Tip: Instead of typing ' std:: ' every time you can put a line of code after the #include like this(more clean and fast):
 
@@ -76,3 +91,5 @@ int main() {
 
 ---
 
+=======
+>>>>>>> 5322fab (	modified:   hello_world/README.md)
