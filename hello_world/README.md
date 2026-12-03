@@ -10,9 +10,7 @@ Welcome to your very first C++ program! Before building complex apps or games, e
 Welcome to your very first C++ program! Before building complex apps or games, every programmer starts by making the computer say **"Hello World"**.
 
 ## 💻 The Code (`hello_world.cpp`)
->>>>>>> 5322fab (	modified:   hello_world/README.md)
 
-```cpp
 #include <iostream>
 
 int main() {
@@ -92,4 +90,3 @@ int main() {
 ---
 
 =======
->>>>>>> 5322fab (	modified:   hello_world/README.md)
