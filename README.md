@@ -9,4 +9,8 @@ If you have any doubts, contact me in my Gmail account - karthikvprasanth@gmail.
 Chapters:
 1. hello_world
 2. variables_and_datatypes
-3. 
+3. cin
+4. while_loops
+5. for_loops
+6. funcs
+7. 
